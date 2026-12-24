@@ -3,7 +3,7 @@
 
 package:
   name: r-netrep
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9c4b5475a2fd65af7cdc28160d8f769f751a79063545bc709dce149f7a314093
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
